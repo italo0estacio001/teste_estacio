@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Studio RonRon",
+    "slug": "studio-ronron-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.jpg",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logo.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#E8D5F2"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.studioronron.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.jpg",
+        "backgroundColor": "#E8D5F2"
+      },
+      "package": "com.studioronron.app",
+      "permissions": [
+        "android.permission.CALL_PHONE"
+      ],
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/logo.jpg"
+    }
+  }
+}
